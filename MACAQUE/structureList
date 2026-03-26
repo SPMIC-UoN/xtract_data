@@ -23,8 +23,6 @@ fa_l 3
 fa_r 3
 fma 0.5
 fmi 0.5
-fx_l 10
-fx_r 10
 ilf_l 3
 ilf_r 3
 ifo_l 3
@@ -36,17 +34,35 @@ or_l 10
 or_r 10
 str_l 1
 str_r 1
-
-# Katherine test2 symm
 slf1_l 10
 slf1_r 10
 slf2_l 10
 slf2_r 10
 slf3_l 10
 slf3_r 10
-
-ac 5
-uf_l 1
-uf_r 1
 vof_l 10
 vof_r 10
+
+ac 10
+fx_l 10
+fx_r 10
+amf_l 10
+amf_r 10
+uf_l 10
+uf_r 10
+stbm_l 10
+stbm_r 10
+mb_l 10
+mb_r 10
+emcf_l 10
+emcf_r 10
+stbf_l 10
+stbf_r 10
+stbt_l 10
+stbt_r 10
+stbp_l 10
+stbp_r 10
+emct_l 10
+emct_r 10
+emcp_l 10
+emcp_r 10
